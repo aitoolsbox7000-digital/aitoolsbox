@@ -1,0 +1,1682 @@
+[
+  {
+    "category": "AI Assistants",
+    "name": "ChatGPT",
+    "url": "https://chatgpt.com/",
+    "pricing": "Freemium",
+    "description": "A general-purpose AI assistant for brainstorming, drafting, reasoning and working with files.",
+    "best_for": "Everyday work and creative tasks",
+    "capabilities": [
+      "Conversational assistance",
+      "Drafting and editing",
+      "File analysis"
+    ],
+    "slug": "chatgpt"
+  },
+  {
+    "category": "AI Assistants",
+    "name": "Claude",
+    "url": "https://claude.ai/",
+    "pricing": "Freemium",
+    "description": "Anthropic's assistant for thoughtful writing, document analysis and coding support.",
+    "best_for": "Long documents and writing",
+    "capabilities": [
+      "Document understanding",
+      "Reasoning",
+      "Code assistance"
+    ],
+    "slug": "claude"
+  },
+  {
+    "category": "AI Assistants",
+    "name": "Gemini",
+    "url": "https://gemini.google.com/",
+    "pricing": "Freemium",
+    "description": "Google's AI assistant for questions, planning, content creation and multimodal tasks.",
+    "best_for": "Google ecosystem users",
+    "capabilities": [
+      "Multimodal inputs",
+      "Writing help",
+      "Planning and research"
+    ],
+    "slug": "gemini"
+  },
+  {
+    "category": "AI Assistants",
+    "name": "Microsoft Copilot",
+    "url": "https://copilot.microsoft.com/",
+    "pricing": "Freemium",
+    "description": "Microsoft's conversational AI for researching ideas, generating content and getting work done.",
+    "best_for": "Everyday productivity",
+    "capabilities": [
+      "Web-assisted answers",
+      "Content creation",
+      "Microsoft integrations"
+    ],
+    "slug": "microsoft-copilot"
+  },
+  {
+    "category": "AI Assistants",
+    "name": "Perplexity",
+    "url": "https://www.perplexity.ai/",
+    "pricing": "Freemium",
+    "description": "An answer engine that helps explore questions and find information with source references.",
+    "best_for": "Fast, source-led research",
+    "capabilities": [
+      "Source-linked answers",
+      "Follow-up questions",
+      "Topic discovery"
+    ],
+    "slug": "perplexity"
+  },
+  {
+    "category": "AI Assistants",
+    "name": "Poe",
+    "url": "https://poe.com/",
+    "pricing": "Freemium",
+    "description": "A platform for interacting with multiple AI models and user-created bots in one interface.",
+    "best_for": "Comparing different assistants",
+    "capabilities": [
+      "Multi-model chat",
+      "Custom bots",
+      "Conversation history"
+    ],
+    "slug": "poe"
+  },
+  {
+    "category": "AI Assistants",
+    "name": "Mistral Le Chat",
+    "url": "https://chat.mistral.ai/",
+    "pricing": "Freemium",
+    "description": "Mistral's conversational assistant for questions, writing and working through tasks.",
+    "best_for": "General AI assistance",
+    "capabilities": [
+      "Conversational chat",
+      "Writing support",
+      "Reasoning"
+    ],
+    "slug": "mistral-le-chat"
+  },
+  {
+    "category": "AI Assistants",
+    "name": "DeepSeek",
+    "url": "https://www.deepseek.com/",
+    "pricing": "Freemium",
+    "description": "AI models and chat services designed for reasoning, coding and text generation.",
+    "best_for": "Reasoning and technical questions",
+    "capabilities": [
+      "Chat",
+      "Code generation",
+      "Mathematical reasoning"
+    ],
+    "slug": "deepseek"
+  },
+  {
+    "category": "AI Assistants",
+    "name": "HuggingChat",
+    "url": "https://huggingface.co/chat/",
+    "pricing": "Free",
+    "description": "An interface for experimenting with publicly available AI chat models from the Hugging Face ecosystem.",
+    "best_for": "Exploring open models",
+    "capabilities": [
+      "Model selection",
+      "AI conversation",
+      "Open-model experimentation"
+    ],
+    "slug": "huggingchat"
+  },
+  {
+    "category": "AI Assistants",
+    "name": "Duck.ai",
+    "url": "https://duck.ai/",
+    "pricing": "Freemium",
+    "description": "DuckDuckGo's privacy-oriented chat interface for accessing AI assistants.",
+    "best_for": "Private AI exploration",
+    "capabilities": [
+      "Conversational AI",
+      "Model choice",
+      "Privacy-focused access"
+    ],
+    "slug": "duck-ai"
+  },
+  {
+    "category": "Writing & Content",
+    "name": "Jasper",
+    "url": "https://www.jasper.ai/",
+    "pricing": "Paid",
+    "description": "AI-assisted content creation for marketing teams that need consistent brand messaging.",
+    "best_for": "Brand-aligned marketing copy",
+    "capabilities": [
+      "Brand voice",
+      "Content campaigns",
+      "Draft generation"
+    ],
+    "slug": "jasper"
+  },
+  {
+    "category": "Writing & Content",
+    "name": "Copy.ai",
+    "url": "https://www.copy.ai/",
+    "pricing": "Paid",
+    "description": "An AI-powered platform for creating content and automating go-to-market workflows.",
+    "best_for": "Marketing and sales teams",
+    "capabilities": [
+      "Copy generation",
+      "GTM workflows",
+      "Content repurposing"
+    ],
+    "slug": "copy-ai"
+  },
+  {
+    "category": "Writing & Content",
+    "name": "Writesonic",
+    "url": "https://writesonic.com/",
+    "pricing": "Paid",
+    "description": "AI tooling for marketing content, search visibility and related content workflows.",
+    "best_for": "SEO and content marketers",
+    "capabilities": [
+      "Article generation",
+      "Content optimization",
+      "Search visibility insights"
+    ],
+    "slug": "writesonic"
+  },
+  {
+    "category": "Writing & Content",
+    "name": "Grammarly",
+    "url": "https://www.grammarly.com/",
+    "pricing": "Freemium",
+    "description": "Writing assistance that helps improve clarity, grammar, tone and communication.",
+    "best_for": "Professional writing",
+    "capabilities": [
+      "Grammar suggestions",
+      "Tone guidance",
+      "Rewrite assistance"
+    ],
+    "slug": "grammarly"
+  },
+  {
+    "category": "Writing & Content",
+    "name": "QuillBot",
+    "url": "https://quillbot.com/",
+    "pricing": "Freemium",
+    "description": "A writing toolkit for paraphrasing, checking grammar and improving readability.",
+    "best_for": "Students and editors",
+    "capabilities": [
+      "Paraphrasing",
+      "Grammar checking",
+      "Summarization"
+    ],
+    "slug": "quillbot"
+  },
+  {
+    "category": "Writing & Content",
+    "name": "Wordtune",
+    "url": "https://www.wordtune.com/",
+    "pricing": "Freemium",
+    "description": "An AI writing companion focused on rewriting sentences and improving expression.",
+    "best_for": "Clearer emails and prose",
+    "capabilities": [
+      "Rewriting",
+      "Tone adjustment",
+      "Text suggestions"
+    ],
+    "slug": "wordtune"
+  },
+  {
+    "category": "Writing & Content",
+    "name": "Sudowrite",
+    "url": "https://www.sudowrite.com/",
+    "pricing": "Paid",
+    "description": "A creative writing assistant designed for fiction authors and storytellers.",
+    "best_for": "Novel and fiction drafting",
+    "capabilities": [
+      "Story brainstorming",
+      "Scene development",
+      "Prose expansion"
+    ],
+    "slug": "sudowrite"
+  },
+  {
+    "category": "Writing & Content",
+    "name": "Rytr",
+    "url": "https://rytr.me/",
+    "pricing": "Freemium",
+    "description": "An AI writing tool for short-form copy and everyday content drafting.",
+    "best_for": "Quick content drafts",
+    "capabilities": [
+      "Copy templates",
+      "Tone selection",
+      "Text generation"
+    ],
+    "slug": "rytr"
+  },
+  {
+    "category": "Writing & Content",
+    "name": "Anyword",
+    "url": "https://anyword.com/",
+    "pricing": "Paid",
+    "description": "A marketing copy platform focused on generating and evaluating campaign messaging.",
+    "best_for": "Performance-oriented copywriting",
+    "capabilities": [
+      "Ad copy",
+      "Audience messaging",
+      "Copy insights"
+    ],
+    "slug": "anyword"
+  },
+  {
+    "category": "Writing & Content",
+    "name": "LanguageTool",
+    "url": "https://languagetool.org/",
+    "pricing": "Freemium",
+    "description": "A multilingual writing assistant for spelling, grammar and style suggestions.",
+    "best_for": "Multilingual editing",
+    "capabilities": [
+      "Grammar checking",
+      "Style suggestions",
+      "Language support"
+    ],
+    "slug": "languagetool"
+  },
+  {
+    "category": "Image Generation",
+    "name": "Midjourney",
+    "url": "https://www.midjourney.com/",
+    "pricing": "Paid",
+    "description": "A generative image platform for creating imaginative artwork and visual concepts from prompts.",
+    "best_for": "Concept art and creative visuals",
+    "capabilities": [
+      "Text-to-image",
+      "Image variations",
+      "Style exploration"
+    ],
+    "slug": "midjourney"
+  },
+  {
+    "category": "Image Generation",
+    "name": "Adobe Firefly",
+    "url": "https://firefly.adobe.com/",
+    "pricing": "Freemium",
+    "description": "Adobe's generative creative tools for creating and editing visual assets.",
+    "best_for": "Design and creative production",
+    "capabilities": [
+      "Image generation",
+      "Generative fill",
+      "Visual editing"
+    ],
+    "slug": "adobe-firefly"
+  },
+  {
+    "category": "Image Generation",
+    "name": "Leonardo.Ai",
+    "url": "https://leonardo.ai/",
+    "pricing": "Freemium",
+    "description": "AI image creation and editing tools for visual concepts, game assets and illustrations.",
+    "best_for": "Digital artists and designers",
+    "capabilities": [
+      "Image generation",
+      "Canvas editing",
+      "Visual styles"
+    ],
+    "slug": "leonardo-ai"
+  },
+  {
+    "category": "Image Generation",
+    "name": "Ideogram",
+    "url": "https://ideogram.ai/",
+    "pricing": "Freemium",
+    "description": "An AI image generator useful for compositions that include typography and graphic elements.",
+    "best_for": "Posters and text-rich visuals",
+    "capabilities": [
+      "Prompt-based art",
+      "Typography",
+      "Image editing"
+    ],
+    "slug": "ideogram"
+  },
+  {
+    "category": "Image Generation",
+    "name": "Recraft",
+    "url": "https://www.recraft.ai/",
+    "pricing": "Freemium",
+    "description": "A design-focused image and vector generation platform for consistent visual assets.",
+    "best_for": "Brand graphics and vectors",
+    "capabilities": [
+      "Vector generation",
+      "Image generation",
+      "Style consistency"
+    ],
+    "slug": "recraft"
+  },
+  {
+    "category": "Image Generation",
+    "name": "Playground",
+    "url": "https://playground.com/",
+    "pricing": "Freemium",
+    "description": "A design platform for creating and customizing visual graphics with AI assistance.",
+    "best_for": "Social graphics and design assets",
+    "capabilities": [
+      "Image editing",
+      "Design templates",
+      "AI-assisted creation"
+    ],
+    "slug": "playground"
+  },
+  {
+    "category": "Image Generation",
+    "name": "Clipdrop",
+    "url": "https://clipdrop.co/",
+    "pricing": "Freemium",
+    "description": "A suite of AI tools for image cleanup, background removal and visual generation.",
+    "best_for": "Quick image editing",
+    "capabilities": [
+      "Background removal",
+      "Cleanup",
+      "Image generation"
+    ],
+    "slug": "clipdrop"
+  },
+  {
+    "category": "Image Generation",
+    "name": "Krea",
+    "url": "https://www.krea.ai/",
+    "pricing": "Freemium",
+    "description": "A creative AI platform for generating, enhancing and exploring visual concepts.",
+    "best_for": "Visual experimentation",
+    "capabilities": [
+      "Image generation",
+      "Enhancement",
+      "Real-time creative tools"
+    ],
+    "slug": "krea"
+  },
+  {
+    "category": "Image Generation",
+    "name": "Stable Diffusion",
+    "url": "https://stability.ai/",
+    "pricing": "Free / Self-hosted",
+    "description": "A family of generative image models with local and hosted options, subject to applicable licenses.",
+    "best_for": "Custom image workflows",
+    "capabilities": [
+      "Text-to-image",
+      "Model-based editing",
+      "Local workflows"
+    ],
+    "slug": "stable-diffusion"
+  },
+  {
+    "category": "Image Generation",
+    "name": "Photoroom",
+    "url": "https://www.photoroom.com/",
+    "pricing": "Freemium",
+    "description": "AI-powered photo editing focused on product photography and background changes.",
+    "best_for": "E-commerce product photos",
+    "capabilities": [
+      "Background removal",
+      "Product scenes",
+      "Batch workflows"
+    ],
+    "slug": "photoroom"
+  },
+  {
+    "category": "Video",
+    "name": "Runway",
+    "url": "https://runwayml.com/",
+    "pricing": "Freemium",
+    "description": "A creative AI platform for generating and transforming video and visual content.",
+    "best_for": "Filmmakers and creative teams",
+    "capabilities": [
+      "Video generation",
+      "Image-to-video",
+      "Editing tools"
+    ],
+    "slug": "runway"
+  },
+  {
+    "category": "Video",
+    "name": "Pika",
+    "url": "https://pika.art/",
+    "pricing": "Freemium",
+    "description": "A generative video platform that turns prompts and images into short animated clips.",
+    "best_for": "Short creative videos",
+    "capabilities": [
+      "Text-to-video",
+      "Image animation",
+      "Video effects"
+    ],
+    "slug": "pika"
+  },
+  {
+    "category": "Video",
+    "name": "Luma Dream Machine",
+    "url": "https://lumalabs.ai/dream-machine",
+    "pricing": "Freemium",
+    "description": "A generative visual creation tool for making motion clips and exploring cinematic concepts.",
+    "best_for": "Cinematic concept videos",
+    "capabilities": [
+      "Image-to-video",
+      "Text-to-video",
+      "Creative generation"
+    ],
+    "slug": "luma-dream-machine"
+  },
+  {
+    "category": "Video",
+    "name": "Kling AI",
+    "url": "https://klingai.com/",
+    "pricing": "Freemium",
+    "description": "An AI video generation platform for creating motion from prompts and reference images.",
+    "best_for": "Visual storytelling",
+    "capabilities": [
+      "Text-to-video",
+      "Image-to-video",
+      "Motion generation"
+    ],
+    "slug": "kling-ai"
+  },
+  {
+    "category": "Video",
+    "name": "HeyGen",
+    "url": "https://www.heygen.com/",
+    "pricing": "Freemium",
+    "description": "An AI video creation platform featuring virtual presenters and video localization.",
+    "best_for": "Training and presenter videos",
+    "capabilities": [
+      "AI avatars",
+      "Video translation",
+      "Script-to-video"
+    ],
+    "slug": "heygen"
+  },
+  {
+    "category": "Video",
+    "name": "Synthesia",
+    "url": "https://www.synthesia.io/",
+    "pricing": "Freemium",
+    "description": "A platform for creating presenter-led videos from scripts without traditional filming.",
+    "best_for": "Corporate learning videos",
+    "capabilities": [
+      "AI presenters",
+      "Script-to-video",
+      "Multilingual production"
+    ],
+    "slug": "synthesia"
+  },
+  {
+    "category": "Video",
+    "name": "Descript",
+    "url": "https://www.descript.com/",
+    "pricing": "Freemium",
+    "description": "A text-based media editor with AI features for editing audio and video projects.",
+    "best_for": "Podcasts and video editing",
+    "capabilities": [
+      "Transcript editing",
+      "Captions",
+      "Audio cleanup"
+    ],
+    "slug": "descript"
+  },
+  {
+    "category": "Video",
+    "name": "CapCut",
+    "url": "https://www.capcut.com/",
+    "pricing": "Freemium",
+    "description": "A video editor with AI-assisted captions, effects and social video production tools.",
+    "best_for": "Social media video creation",
+    "capabilities": [
+      "Video editing",
+      "Automatic captions",
+      "Creative effects"
+    ],
+    "slug": "capcut"
+  },
+  {
+    "category": "Video",
+    "name": "OpusClip",
+    "url": "https://www.opus.pro/",
+    "pricing": "Freemium",
+    "description": "An AI video repurposing tool for turning longer videos into short clips.",
+    "best_for": "Short-form repurposing",
+    "capabilities": [
+      "Clip extraction",
+      "Automatic captions",
+      "Video reframing"
+    ],
+    "slug": "opusclip"
+  },
+  {
+    "category": "Video",
+    "name": "VEED",
+    "url": "https://www.veed.io/",
+    "pricing": "Freemium",
+    "description": "An online video editor with AI-assisted editing, subtitles and content creation.",
+    "best_for": "Quick browser-based video production",
+    "capabilities": [
+      "Video editing",
+      "Subtitles",
+      "AI-assisted tools"
+    ],
+    "slug": "veed"
+  },
+  {
+    "category": "Coding",
+    "name": "GitHub Copilot",
+    "url": "https://github.com/features/copilot",
+    "pricing": "Freemium",
+    "description": "An AI coding assistant integrated into developer workflows and supported editors.",
+    "best_for": "Software development",
+    "capabilities": [
+      "Code completion",
+      "Code chat",
+      "Development assistance"
+    ],
+    "slug": "github-copilot"
+  },
+  {
+    "category": "Coding",
+    "name": "Cursor",
+    "url": "https://www.cursor.com/",
+    "pricing": "Freemium",
+    "description": "An AI-powered code editor for writing, navigating and editing codebases.",
+    "best_for": "AI-assisted development",
+    "capabilities": [
+      "Codebase chat",
+      "Multi-file edits",
+      "Code completion"
+    ],
+    "slug": "cursor"
+  },
+  {
+    "category": "Coding",
+    "name": "Windsurf",
+    "url": "https://windsurf.com/",
+    "pricing": "Freemium",
+    "description": "An AI-powered development environment with agentic coding assistance.",
+    "best_for": "Codebase-scale development",
+    "capabilities": [
+      "AI editor",
+      "Context-aware coding",
+      "Agent workflows"
+    ],
+    "slug": "windsurf"
+  },
+  {
+    "category": "Coding",
+    "name": "Replit",
+    "url": "https://replit.com/",
+    "pricing": "Freemium",
+    "description": "A browser-based development platform that helps create, run and deploy software projects.",
+    "best_for": "Rapid application prototypes",
+    "capabilities": [
+      "Browser IDE",
+      "AI coding",
+      "Project deployment"
+    ],
+    "slug": "replit"
+  },
+  {
+    "category": "Coding",
+    "name": "Tabnine",
+    "url": "https://www.tabnine.com/",
+    "pricing": "Paid",
+    "description": "An AI coding assistant designed to support software development teams.",
+    "best_for": "Business development teams",
+    "capabilities": [
+      "Code suggestions",
+      "AI chat",
+      "Team workflows"
+    ],
+    "slug": "tabnine"
+  },
+  {
+    "category": "Coding",
+    "name": "Amazon Q Developer",
+    "url": "https://aws.amazon.com/q/developer/",
+    "pricing": "Freemium",
+    "description": "Amazon's AI assistant for software development and working with AWS services.",
+    "best_for": "AWS and cloud development",
+    "capabilities": [
+      "Code assistance",
+      "Cloud guidance",
+      "Development workflows"
+    ],
+    "slug": "amazon-q-developer"
+  },
+  {
+    "category": "Coding",
+    "name": "Continue",
+    "url": "https://www.continue.dev/",
+    "pricing": "Free / Self-hosted",
+    "description": "An open-source-oriented AI coding assistant that integrates configurable models into developer workflows.",
+    "best_for": "Custom AI coding workflows",
+    "capabilities": [
+      "Editor integration",
+      "Model configuration",
+      "Code chat"
+    ],
+    "slug": "continue"
+  },
+  {
+    "category": "Coding",
+    "name": "v0",
+    "url": "https://v0.dev/",
+    "pricing": "Freemium",
+    "description": "Vercel's AI development tool for generating web interfaces and applications.",
+    "best_for": "UI prototyping",
+    "capabilities": [
+      "Prompt-to-interface",
+      "Code generation",
+      "Web app iteration"
+    ],
+    "slug": "v0"
+  },
+  {
+    "category": "Coding",
+    "name": "Bolt.new",
+    "url": "https://bolt.new/",
+    "pricing": "Freemium",
+    "description": "A browser-based AI application builder for generating and iterating on full-stack projects.",
+    "best_for": "Rapid web prototypes",
+    "capabilities": [
+      "Prompt-to-app",
+      "Browser development",
+      "Code editing"
+    ],
+    "slug": "bolt-new"
+  },
+  {
+    "category": "Coding",
+    "name": "Lovable",
+    "url": "https://lovable.dev/",
+    "pricing": "Freemium",
+    "description": "An AI app-building platform that turns natural-language instructions into web projects.",
+    "best_for": "Non-technical app prototyping",
+    "capabilities": [
+      "Prompt-to-app",
+      "Visual iteration",
+      "Code-backed projects"
+    ],
+    "slug": "lovable"
+  },
+  {
+    "category": "Audio & Voice",
+    "name": "ElevenLabs",
+    "url": "https://elevenlabs.io/",
+    "pricing": "Freemium",
+    "description": "AI audio generation and speech tools for creating voiceovers and other spoken content.",
+    "best_for": "Narration and voice production",
+    "capabilities": [
+      "Text-to-speech",
+      "Voice design",
+      "Audio tools"
+    ],
+    "slug": "elevenlabs"
+  },
+  {
+    "category": "Audio & Voice",
+    "name": "Murf",
+    "url": "https://murf.ai/",
+    "pricing": "Freemium",
+    "description": "An AI voiceover platform for creating spoken narration for presentations and media.",
+    "best_for": "Professional voiceovers",
+    "capabilities": [
+      "Text-to-speech",
+      "Voice editing",
+      "Narration"
+    ],
+    "slug": "murf"
+  },
+  {
+    "category": "Audio & Voice",
+    "name": "Speechify",
+    "url": "https://speechify.com/",
+    "pricing": "Freemium",
+    "description": "Text-to-speech tools for listening to written content and creating spoken audio.",
+    "best_for": "Reading and accessibility",
+    "capabilities": [
+      "Text-to-speech",
+      "Document listening",
+      "Voice options"
+    ],
+    "slug": "speechify"
+  },
+  {
+    "category": "Audio & Voice",
+    "name": "Suno",
+    "url": "https://suno.com/",
+    "pricing": "Freemium",
+    "description": "An AI music-generation platform for creating original songs and audio from prompts.",
+    "best_for": "Original music ideation",
+    "capabilities": [
+      "Music generation",
+      "Prompt-driven creation",
+      "Song experimentation"
+    ],
+    "slug": "suno"
+  },
+  {
+    "category": "Audio & Voice",
+    "name": "Udio",
+    "url": "https://www.udio.com/",
+    "pricing": "Freemium",
+    "description": "An AI music creation platform for experimenting with generated tracks and musical ideas.",
+    "best_for": "Music brainstorming",
+    "capabilities": [
+      "Music generation",
+      "Audio creation",
+      "Creative controls"
+    ],
+    "slug": "udio"
+  },
+  {
+    "category": "Audio & Voice",
+    "name": "Auphonic",
+    "url": "https://auphonic.com/",
+    "pricing": "Freemium",
+    "description": "Automated audio processing that helps improve levels, loudness and spoken recordings.",
+    "best_for": "Podcast post-production",
+    "capabilities": [
+      "Audio leveling",
+      "Noise processing",
+      "Loudness normalization"
+    ],
+    "slug": "auphonic"
+  },
+  {
+    "category": "Audio & Voice",
+    "name": "Krisp",
+    "url": "https://krisp.ai/",
+    "pricing": "Freemium",
+    "description": "AI-powered meeting and call tools for reducing background noise and capturing notes.",
+    "best_for": "Clear online meetings",
+    "capabilities": [
+      "Noise cancellation",
+      "Meeting notes",
+      "Call assistance"
+    ],
+    "slug": "krisp"
+  },
+  {
+    "category": "Audio & Voice",
+    "name": "Voicemod",
+    "url": "https://www.voicemod.net/",
+    "pricing": "Freemium",
+    "description": "Real-time voice effects and sound tools for gaming and live content.",
+    "best_for": "Live entertainment",
+    "capabilities": [
+      "Voice effects",
+      "Soundboard",
+      "Real-time processing"
+    ],
+    "slug": "voicemod"
+  },
+  {
+    "category": "Audio & Voice",
+    "name": "Whisper",
+    "url": "https://github.com/openai/whisper",
+    "pricing": "Free / Self-hosted",
+    "description": "An open-source speech recognition model for transcribing and translating audio.",
+    "best_for": "Local speech transcription",
+    "capabilities": [
+      "Speech recognition",
+      "Audio transcription",
+      "Translation"
+    ],
+    "slug": "whisper"
+  },
+  {
+    "category": "Audio & Voice",
+    "name": "Adobe Podcast",
+    "url": "https://podcast.adobe.com/",
+    "pricing": "Freemium",
+    "description": "Browser-based audio tools for enhancing speech and preparing recordings.",
+    "best_for": "Spoken audio cleanup",
+    "capabilities": [
+      "Speech enhancement",
+      "Recording",
+      "Audio preparation"
+    ],
+    "slug": "adobe-podcast"
+  },
+  {
+    "category": "Automation",
+    "name": "Zapier",
+    "url": "https://zapier.com/",
+    "pricing": "Freemium",
+    "description": "A workflow automation platform that connects applications and coordinates repetitive actions.",
+    "best_for": "Business app automation",
+    "capabilities": [
+      "App integrations",
+      "Triggers and actions",
+      "AI-enabled workflows"
+    ],
+    "slug": "zapier"
+  },
+  {
+    "category": "Automation",
+    "name": "Make",
+    "url": "https://www.make.com/",
+    "pricing": "Freemium",
+    "description": "A visual automation builder for designing multi-step workflows across connected services.",
+    "best_for": "Visual workflow automation",
+    "capabilities": [
+      "Scenario builder",
+      "Data mapping",
+      "App integrations"
+    ],
+    "slug": "make"
+  },
+  {
+    "category": "Automation",
+    "name": "n8n",
+    "url": "https://n8n.io/",
+    "pricing": "Free / Self-hosted",
+    "description": "A node-based workflow automation platform with self-hosted and managed cloud options.",
+    "best_for": "Technical automation and AI workflows",
+    "capabilities": [
+      "Node-based automation",
+      "API integration",
+      "Self-hosting"
+    ],
+    "slug": "n8n"
+  },
+  {
+    "category": "Automation",
+    "name": "Power Automate",
+    "url": "https://www.microsoft.com/en-us/power-platform/products/power-automate",
+    "pricing": "Paid",
+    "description": "Microsoft's platform for automating business processes and connecting enterprise applications.",
+    "best_for": "Microsoft business workflows",
+    "capabilities": [
+      "Cloud flows",
+      "Desktop automation",
+      "Microsoft connectors"
+    ],
+    "slug": "power-automate"
+  },
+  {
+    "category": "Automation",
+    "name": "IFTTT",
+    "url": "https://ifttt.com/",
+    "pricing": "Freemium",
+    "description": "A service that links apps and devices using simple trigger-and-action automations.",
+    "best_for": "Personal and smart-home automation",
+    "capabilities": [
+      "Applets",
+      "Device integrations",
+      "Trigger actions"
+    ],
+    "slug": "ifttt"
+  },
+  {
+    "category": "Automation",
+    "name": "Pipedream",
+    "url": "https://pipedream.com/",
+    "pricing": "Freemium",
+    "description": "A developer-focused platform for connecting APIs and building event-driven workflows.",
+    "best_for": "API-driven automation",
+    "capabilities": [
+      "Event triggers",
+      "Code steps",
+      "API integrations"
+    ],
+    "slug": "pipedream"
+  },
+  {
+    "category": "Automation",
+    "name": "Activepieces",
+    "url": "https://www.activepieces.com/",
+    "pricing": "Free / Self-hosted",
+    "description": "An open-source-oriented automation builder with visual workflow tools and hosted options.",
+    "best_for": "Self-managed no-code automation",
+    "capabilities": [
+      "Visual flows",
+      "App integrations",
+      "Self-hosting"
+    ],
+    "slug": "activepieces"
+  },
+  {
+    "category": "Automation",
+    "name": "Gumloop",
+    "url": "https://www.gumloop.com/",
+    "pricing": "Paid",
+    "description": "A visual AI automation platform for building workflows around data, documents and online tasks.",
+    "best_for": "AI-powered data workflows",
+    "capabilities": [
+      "Workflow builder",
+      "Data extraction",
+      "AI steps"
+    ],
+    "slug": "gumloop"
+  },
+  {
+    "category": "Automation",
+    "name": "Bardeen",
+    "url": "https://www.bardeen.ai/",
+    "pricing": "Freemium",
+    "description": "A browser automation platform for extracting data and streamlining repetitive online work.",
+    "best_for": "Browser-based business automation",
+    "capabilities": [
+      "Browser automation",
+      "Data extraction",
+      "Workflow templates"
+    ],
+    "slug": "bardeen"
+  },
+  {
+    "category": "Automation",
+    "name": "Workato",
+    "url": "https://www.workato.com/",
+    "pricing": "Paid",
+    "description": "An enterprise platform for integrating applications and automating business processes.",
+    "best_for": "Enterprise orchestration",
+    "capabilities": [
+      "Connectors",
+      "Workflow orchestration",
+      "Process automation"
+    ],
+    "slug": "workato"
+  },
+  {
+    "category": "Marketing & SEO",
+    "name": "Surfer",
+    "url": "https://surferseo.com/",
+    "pricing": "Paid",
+    "description": "A search-focused content optimization platform for planning and improving articles.",
+    "best_for": "SEO content optimization",
+    "capabilities": [
+      "Content editor",
+      "Search analysis",
+      "Content planning"
+    ],
+    "slug": "surfer"
+  },
+  {
+    "category": "Marketing & SEO",
+    "name": "Semrush",
+    "url": "https://www.semrush.com/",
+    "pricing": "Paid",
+    "description": "A digital marketing platform with SEO, competitor research and content tooling.",
+    "best_for": "SEO and marketing agencies",
+    "capabilities": [
+      "Keyword research",
+      "Site audits",
+      "Competitor analysis"
+    ],
+    "slug": "semrush"
+  },
+  {
+    "category": "Marketing & SEO",
+    "name": "Ahrefs",
+    "url": "https://ahrefs.com/",
+    "pricing": "Paid",
+    "description": "A search marketing platform for analyzing backlinks, keywords and website performance.",
+    "best_for": "SEO research",
+    "capabilities": [
+      "Backlink analysis",
+      "Keyword research",
+      "Site audit"
+    ],
+    "slug": "ahrefs"
+  },
+  {
+    "category": "Marketing & SEO",
+    "name": "Frase",
+    "url": "https://www.frase.io/",
+    "pricing": "Paid",
+    "description": "An AI-assisted content research and optimization tool for search-oriented writing.",
+    "best_for": "Content briefs and SEO",
+    "capabilities": [
+      "SERP research",
+      "Content briefs",
+      "Text optimization"
+    ],
+    "slug": "frase"
+  },
+  {
+    "category": "Marketing & SEO",
+    "name": "MarketMuse",
+    "url": "https://www.marketmuse.com/",
+    "pricing": "Paid",
+    "description": "A content intelligence platform for evaluating topics and planning content strategies.",
+    "best_for": "Editorial strategy",
+    "capabilities": [
+      "Topic analysis",
+      "Content planning",
+      "Content optimization"
+    ],
+    "slug": "marketmuse"
+  },
+  {
+    "category": "Marketing & SEO",
+    "name": "AdCreative.ai",
+    "url": "https://www.adcreative.ai/",
+    "pricing": "Paid",
+    "description": "An AI-assisted platform for creating visual and text assets for advertising campaigns.",
+    "best_for": "Performance ad creatives",
+    "capabilities": [
+      "Ad asset creation",
+      "Creative templates",
+      "Campaign ideation"
+    ],
+    "slug": "adcreative-ai"
+  },
+  {
+    "category": "Marketing & SEO",
+    "name": "Predis.ai",
+    "url": "https://predis.ai/",
+    "pricing": "Freemium",
+    "description": "AI-supported creation of social media content, graphics and captions.",
+    "best_for": "Social content teams",
+    "capabilities": [
+      "Post generation",
+      "Visual content",
+      "Caption writing"
+    ],
+    "slug": "predis-ai"
+  },
+  {
+    "category": "Marketing & SEO",
+    "name": "Ocoya",
+    "url": "https://www.ocoya.com/",
+    "pricing": "Paid",
+    "description": "A social media workflow platform combining AI content tools and post scheduling.",
+    "best_for": "Social media management",
+    "capabilities": [
+      "AI copywriting",
+      "Scheduling",
+      "Content creation"
+    ],
+    "slug": "ocoya"
+  },
+  {
+    "category": "Marketing & SEO",
+    "name": "Buffer",
+    "url": "https://buffer.com/",
+    "pricing": "Freemium",
+    "description": "A social publishing platform with planning and AI-assisted content features.",
+    "best_for": "Social publishing",
+    "capabilities": [
+      "Post scheduling",
+      "Content planning",
+      "AI assistance"
+    ],
+    "slug": "buffer"
+  },
+  {
+    "category": "Marketing & SEO",
+    "name": "HubSpot",
+    "url": "https://www.hubspot.com/",
+    "pricing": "Freemium",
+    "description": "A customer platform combining CRM, marketing, sales and AI-supported business tools.",
+    "best_for": "Inbound marketing",
+    "capabilities": [
+      "CRM",
+      "Marketing workflows",
+      "Content assistance"
+    ],
+    "slug": "hubspot"
+  },
+  {
+    "category": "Productivity",
+    "name": "Notion",
+    "url": "https://www.notion.so/",
+    "pricing": "Freemium",
+    "description": "A connected workspace for notes, documents, knowledge bases and AI-assisted work.",
+    "best_for": "Team knowledge and planning",
+    "capabilities": [
+      "Documents",
+      "Databases",
+      "AI assistance"
+    ],
+    "slug": "notion"
+  },
+  {
+    "category": "Productivity",
+    "name": "ClickUp",
+    "url": "https://clickup.com/",
+    "pricing": "Freemium",
+    "description": "A work management platform with tasks, documents and AI-assisted productivity features.",
+    "best_for": "Project and task management",
+    "capabilities": [
+      "Task management",
+      "Documents",
+      "AI assistance"
+    ],
+    "slug": "clickup"
+  },
+  {
+    "category": "Productivity",
+    "name": "Motion",
+    "url": "https://www.usemotion.com/",
+    "pricing": "Paid",
+    "description": "An AI-assisted planning tool for arranging tasks, meetings and schedules.",
+    "best_for": "Automatic scheduling",
+    "capabilities": [
+      "Calendar planning",
+      "Task scheduling",
+      "Project organization"
+    ],
+    "slug": "motion"
+  },
+  {
+    "category": "Productivity",
+    "name": "Reclaim.ai",
+    "url": "https://reclaim.ai/",
+    "pricing": "Freemium",
+    "description": "A scheduling assistant for finding time for tasks, habits and meetings on calendars.",
+    "best_for": "Calendar management",
+    "capabilities": [
+      "Smart scheduling",
+      "Calendar integration",
+      "Time blocking"
+    ],
+    "slug": "reclaim-ai"
+  },
+  {
+    "category": "Productivity",
+    "name": "Otter.ai",
+    "url": "https://otter.ai/",
+    "pricing": "Freemium",
+    "description": "A meeting assistant that transcribes conversations and generates meeting notes.",
+    "best_for": "Meeting documentation",
+    "capabilities": [
+      "Transcription",
+      "Meeting summaries",
+      "Collaboration"
+    ],
+    "slug": "otter-ai"
+  },
+  {
+    "category": "Productivity",
+    "name": "Fireflies.ai",
+    "url": "https://fireflies.ai/",
+    "pricing": "Freemium",
+    "description": "An AI meeting assistant for capturing, transcribing and searching conversations.",
+    "best_for": "Meeting follow-up",
+    "capabilities": [
+      "Meeting transcription",
+      "Summaries",
+      "Conversation search"
+    ],
+    "slug": "fireflies-ai"
+  },
+  {
+    "category": "Productivity",
+    "name": "Fathom",
+    "url": "https://fathom.video/",
+    "pricing": "Freemium",
+    "description": "An AI meeting assistant that captures meeting notes and summaries.",
+    "best_for": "Sales and team meetings",
+    "capabilities": [
+      "Meeting recording",
+      "AI summaries",
+      "Follow-up notes"
+    ],
+    "slug": "fathom"
+  },
+  {
+    "category": "Productivity",
+    "name": "Mem",
+    "url": "https://mem.ai/",
+    "pricing": "Paid",
+    "description": "An AI-assisted notes workspace for capturing information and finding related ideas.",
+    "best_for": "Personal knowledge management",
+    "capabilities": [
+      "Notes",
+      "AI search",
+      "Knowledge organization"
+    ],
+    "slug": "mem"
+  },
+  {
+    "category": "Productivity",
+    "name": "Taskade",
+    "url": "https://www.taskade.com/",
+    "pricing": "Freemium",
+    "description": "A collaborative productivity tool for organizing projects and building AI-assisted workflows.",
+    "best_for": "Small team collaboration",
+    "capabilities": [
+      "Task lists",
+      "Project views",
+      "AI agents"
+    ],
+    "slug": "taskade"
+  },
+  {
+    "category": "Productivity",
+    "name": "Read AI",
+    "url": "https://www.read.ai/",
+    "pricing": "Freemium",
+    "description": "An AI productivity assistant for capturing meeting insights and related work context.",
+    "best_for": "Meeting insights",
+    "capabilities": [
+      "Meeting summaries",
+      "Transcription",
+      "Conversation insights"
+    ],
+    "slug": "read-ai"
+  },
+  {
+    "category": "Research & Learning",
+    "name": "NotebookLM",
+    "url": "https://notebooklm.google.com/",
+    "pricing": "Freemium",
+    "description": "Google's research notebook for asking questions about supplied sources and producing study materials.",
+    "best_for": "Source-based learning",
+    "capabilities": [
+      "Source-grounded questions",
+      "Summaries",
+      "Study aids"
+    ],
+    "slug": "notebooklm"
+  },
+  {
+    "category": "Research & Learning",
+    "name": "Elicit",
+    "url": "https://elicit.com/",
+    "pricing": "Freemium",
+    "description": "An AI research assistant focused on discovering and analyzing scholarly literature.",
+    "best_for": "Literature reviews",
+    "capabilities": [
+      "Paper discovery",
+      "Research summaries",
+      "Evidence extraction"
+    ],
+    "slug": "elicit"
+  },
+  {
+    "category": "Research & Learning",
+    "name": "Consensus",
+    "url": "https://consensus.app/",
+    "pricing": "Freemium",
+    "description": "An AI search engine for exploring findings from scientific research papers.",
+    "best_for": "Evidence-based questions",
+    "capabilities": [
+      "Scholarly search",
+      "Research answers",
+      "Paper discovery"
+    ],
+    "slug": "consensus"
+  },
+  {
+    "category": "Research & Learning",
+    "name": "SciSpace",
+    "url": "https://scispace.com/",
+    "pricing": "Freemium",
+    "description": "A research workspace for discovering academic papers and understanding their contents.",
+    "best_for": "Academic reading",
+    "capabilities": [
+      "Paper search",
+      "PDF assistance",
+      "Research explanations"
+    ],
+    "slug": "scispace"
+  },
+  {
+    "category": "Research & Learning",
+    "name": "ResearchRabbit",
+    "url": "https://www.researchrabbit.ai/",
+    "pricing": "Free",
+    "description": "A literature discovery tool for exploring connections among research papers and authors.",
+    "best_for": "Citation discovery",
+    "capabilities": [
+      "Paper discovery",
+      "Citation networks",
+      "Collections"
+    ],
+    "slug": "researchrabbit"
+  },
+  {
+    "category": "Research & Learning",
+    "name": "Semantic Scholar",
+    "url": "https://www.semanticscholar.org/",
+    "pricing": "Free",
+    "description": "An AI-assisted scholarly search platform for finding and exploring academic publications.",
+    "best_for": "Academic literature discovery",
+    "capabilities": [
+      "Paper search",
+      "Citation exploration",
+      "Research alerts"
+    ],
+    "slug": "semantic-scholar"
+  },
+  {
+    "category": "Research & Learning",
+    "name": "Connected Papers",
+    "url": "https://www.connectedpapers.com/",
+    "pricing": "Freemium",
+    "description": "A visual tool for finding related academic papers based on their relationships.",
+    "best_for": "Research mapping",
+    "capabilities": [
+      "Paper graphs",
+      "Related literature",
+      "Visual discovery"
+    ],
+    "slug": "connected-papers"
+  },
+  {
+    "category": "Research & Learning",
+    "name": "Wolfram Alpha",
+    "url": "https://www.wolframalpha.com/",
+    "pricing": "Freemium",
+    "description": "A computational knowledge engine for solving mathematical and factual queries.",
+    "best_for": "Math and computational research",
+    "capabilities": [
+      "Symbolic computation",
+      "Data queries",
+      "Mathematical solutions"
+    ],
+    "slug": "wolfram-alpha"
+  },
+  {
+    "category": "Research & Learning",
+    "name": "Khanmigo",
+    "url": "https://www.khanacademy.org/khan-labs",
+    "pricing": "Paid",
+    "description": "Khan Academy's AI-powered learning and teaching assistant, with availability varying by region and role.",
+    "best_for": "Guided learning",
+    "capabilities": [
+      "Tutoring support",
+      "Learning guidance",
+      "Teaching tools"
+    ],
+    "slug": "khanmigo"
+  },
+  {
+    "category": "Research & Learning",
+    "name": "Explainpaper",
+    "url": "https://www.explainpaper.com/",
+    "pricing": "Freemium",
+    "description": "A tool for helping readers make sense of technical passages in research papers.",
+    "best_for": "Understanding academic texts",
+    "capabilities": [
+      "Paper reading",
+      "Passage explanations",
+      "Follow-up questions"
+    ],
+    "slug": "explainpaper"
+  },
+  {
+    "category": "Design & Presentations",
+    "name": "Canva",
+    "url": "https://www.canva.com/",
+    "pricing": "Freemium",
+    "description": "A visual design platform with templates and AI-supported creative tools for many formats.",
+    "best_for": "Marketing and everyday design",
+    "capabilities": [
+      "Design templates",
+      "AI creation",
+      "Brand assets"
+    ],
+    "slug": "canva"
+  },
+  {
+    "category": "Design & Presentations",
+    "name": "Gamma",
+    "url": "https://gamma.app/",
+    "pricing": "Freemium",
+    "description": "An AI-assisted platform for creating presentations, documents and webpages.",
+    "best_for": "Fast presentations",
+    "capabilities": [
+      "Prompt-to-deck",
+      "Layout generation",
+      "Web sharing"
+    ],
+    "slug": "gamma"
+  },
+  {
+    "category": "Design & Presentations",
+    "name": "Beautiful.ai",
+    "url": "https://www.beautiful.ai/",
+    "pricing": "Paid",
+    "description": "A presentation platform that automates layout and supports slide creation.",
+    "best_for": "Business presentations",
+    "capabilities": [
+      "Smart slide layouts",
+      "Presentation templates",
+      "AI assistance"
+    ],
+    "slug": "beautiful-ai"
+  },
+  {
+    "category": "Design & Presentations",
+    "name": "Pitch",
+    "url": "https://pitch.com/",
+    "pricing": "Freemium",
+    "description": "A collaborative presentation editor with AI-assisted creation and team sharing.",
+    "best_for": "Collaborative decks",
+    "capabilities": [
+      "Presentation editing",
+      "Team collaboration",
+      "Deck templates"
+    ],
+    "slug": "pitch"
+  },
+  {
+    "category": "Design & Presentations",
+    "name": "Visme",
+    "url": "https://www.visme.co/",
+    "pricing": "Freemium",
+    "description": "A visual content creation platform with presentation, infographic and AI design features.",
+    "best_for": "Visual business communication",
+    "capabilities": [
+      "Infographics",
+      "Presentation templates",
+      "AI design"
+    ],
+    "slug": "visme"
+  },
+  {
+    "category": "Design & Presentations",
+    "name": "Figma",
+    "url": "https://www.figma.com/",
+    "pricing": "Freemium",
+    "description": "A collaborative interface design and prototyping platform with AI-assisted features.",
+    "best_for": "Product and UI design",
+    "capabilities": [
+      "Interface design",
+      "Prototyping",
+      "Collaboration"
+    ],
+    "slug": "figma"
+  },
+  {
+    "category": "Design & Presentations",
+    "name": "Uizard",
+    "url": "https://uizard.io/",
+    "pricing": "Freemium",
+    "description": "An AI-assisted design tool for turning concepts into interface mockups and prototypes.",
+    "best_for": "Early UI concepts",
+    "capabilities": [
+      "Wireframes",
+      "Prompt-to-design",
+      "Prototyping"
+    ],
+    "slug": "uizard"
+  },
+  {
+    "category": "Design & Presentations",
+    "name": "Framer",
+    "url": "https://www.framer.com/",
+    "pricing": "Freemium",
+    "description": "A visual website builder with design, publishing and AI-assisted creation features.",
+    "best_for": "Portfolio and landing pages",
+    "capabilities": [
+      "Visual web design",
+      "Website publishing",
+      "AI-assisted design"
+    ],
+    "slug": "framer"
+  },
+  {
+    "category": "Design & Presentations",
+    "name": "Looka",
+    "url": "https://looka.com/",
+    "pricing": "Paid",
+    "description": "An AI-assisted brand design service for exploring logos and identity assets.",
+    "best_for": "Brand identity exploration",
+    "capabilities": [
+      "Logo concepts",
+      "Brand kits",
+      "Design customization"
+    ],
+    "slug": "looka"
+  },
+  {
+    "category": "Design & Presentations",
+    "name": "SlidesAI",
+    "url": "https://www.slidesai.io/",
+    "pricing": "Freemium",
+    "description": "An AI presentation add-on that helps turn text into slide drafts.",
+    "best_for": "Text-to-presentation drafting",
+    "capabilities": [
+      "Slide generation",
+      "Text summarization",
+      "Presentation assistance"
+    ],
+    "slug": "slidesai"
+  },
+  {
+    "category": "Sales & Support",
+    "name": "Intercom",
+    "url": "https://www.intercom.com/",
+    "pricing": "Paid",
+    "description": "A customer service platform combining messaging and AI-assisted support workflows.",
+    "best_for": "Customer support teams",
+    "capabilities": [
+      "AI support",
+      "Messaging",
+      "Help center workflows"
+    ],
+    "slug": "intercom"
+  },
+  {
+    "category": "Sales & Support",
+    "name": "Tidio",
+    "url": "https://www.tidio.com/",
+    "pricing": "Freemium",
+    "description": "A customer communication platform with live chat, chatbots and AI support tools.",
+    "best_for": "Small business customer support",
+    "capabilities": [
+      "Live chat",
+      "Chatbots",
+      "AI support"
+    ],
+    "slug": "tidio"
+  },
+  {
+    "category": "Sales & Support",
+    "name": "Manychat",
+    "url": "https://manychat.com/",
+    "pricing": "Freemium",
+    "description": "A messaging automation platform for social channels and customer conversations.",
+    "best_for": "Social messaging automation",
+    "capabilities": [
+      "Conversation flows",
+      "Channel integrations",
+      "Automation"
+    ],
+    "slug": "manychat"
+  },
+  {
+    "category": "Sales & Support",
+    "name": "Botpress",
+    "url": "https://botpress.com/",
+    "pricing": "Freemium",
+    "description": "A platform for designing and deploying AI chatbots and agent workflows.",
+    "best_for": "Custom conversational agents",
+    "capabilities": [
+      "Bot builder",
+      "Knowledge integration",
+      "Workflow design"
+    ],
+    "slug": "botpress"
+  },
+  {
+    "category": "Sales & Support",
+    "name": "Voiceflow",
+    "url": "https://www.voiceflow.com/",
+    "pricing": "Freemium",
+    "description": "A collaborative platform for designing and deploying conversational AI agents.",
+    "best_for": "Chat and voice agents",
+    "capabilities": [
+      "Agent building",
+      "Conversation design",
+      "Knowledge bases"
+    ],
+    "slug": "voiceflow"
+  },
+  {
+    "category": "Sales & Support",
+    "name": "Clay",
+    "url": "https://www.clay.com/",
+    "pricing": "Freemium",
+    "description": "A go-to-market data platform combining enrichment and AI-assisted prospect workflows.",
+    "best_for": "Sales research and enrichment",
+    "capabilities": [
+      "Data enrichment",
+      "Prospect research",
+      "Outreach workflows"
+    ],
+    "slug": "clay"
+  },
+  {
+    "category": "Sales & Support",
+    "name": "Apollo.io",
+    "url": "https://www.apollo.io/",
+    "pricing": "Freemium",
+    "description": "A sales intelligence and engagement platform for finding prospects and managing outreach.",
+    "best_for": "B2B sales teams",
+    "capabilities": [
+      "Prospect database",
+      "Sales engagement",
+      "Workflow tools"
+    ],
+    "slug": "apollo-io"
+  },
+  {
+    "category": "Sales & Support",
+    "name": "Lavender",
+    "url": "https://www.lavender.ai/",
+    "pricing": "Paid",
+    "description": "An AI-assisted email coaching tool for improving sales email writing.",
+    "best_for": "Sales email drafting",
+    "capabilities": [
+      "Email coaching",
+      "Writing suggestions",
+      "Personalization assistance"
+    ],
+    "slug": "lavender"
+  },
+  {
+    "category": "Sales & Support",
+    "name": "Gong",
+    "url": "https://www.gong.io/",
+    "pricing": "Paid",
+    "description": "A revenue intelligence platform that helps sales teams understand customer conversations and pipeline activity.",
+    "best_for": "Sales conversation analysis",
+    "capabilities": [
+      "Conversation insights",
+      "Revenue analytics",
+      "Coaching"
+    ],
+    "slug": "gong"
+  },
+  {
+    "category": "Sales & Support",
+    "name": "Zendesk",
+    "url": "https://www.zendesk.com/",
+    "pricing": "Paid",
+    "description": "A customer service platform with AI-assisted ticketing and support operations.",
+    "best_for": "Customer service operations",
+    "capabilities": [
+      "Ticket management",
+      "AI support",
+      "Knowledge management"
+    ],
+    "slug": "zendesk"
+  }
+]
