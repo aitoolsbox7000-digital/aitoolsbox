@@ -1,0 +1,31 @@
+{
+  "ChatGPT": {
+    "plans": "Free access; paid consumer plans include Go, Plus and Pro. Business and Enterprise options also exist. API billing is separate.",
+    "source": "https://openai.com/business/pricing/"
+  },
+  "Claude": {
+    "plans": "Free access; paid individual plans include Pro and Max. Team and Enterprise options are available. API usage has separate billing.",
+    "source": "https://claude.com/pricing"
+  },
+  "Zapier": {
+    "plans": "Free access with task limits; Professional, Team and Enterprise paid tiers. Compare current task allowances and premium features.",
+    "source": "https://zapier.com/pricing"
+  },
+  "n8n": {
+    "plans": "Community Edition can be self-hosted under applicable terms; cloud and advanced business features have paid plans. Hosting costs may apply.",
+    "source": "https://n8n.io/pricing/"
+  },
+  "GitHub Copilot": {
+    "plans": "Free access with limits; paid individual, Business and Enterprise offerings are available. Check AI credit allowances.",
+    "source": "https://github.com/features/copilot/plans"
+  },
+  "Midjourney": {
+    "plans": "Paid subscription tiers include Basic, Standard, Pro and Mega; compare current generation allowances and usage terms.",
+    "source": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans?isappinstalled=0"
+  },
+  "Make": {
+    "plans": "Free access with limited credits. Core, Pro, Teams and Enterprise options cover larger or more complex workflows.",
+    "source": "https://www.make.com/pricing?billing=yearly"
+  }
+}
+

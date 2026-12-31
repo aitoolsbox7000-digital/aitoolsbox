@@ -101,3 +101,8 @@ No analytics, cookies or API keys are preconfigured. Saved tools are stored in e
 - `scripts/build.py` – zero-dependency generator
 - `scripts/test.py` – structural validation
 - `sitemap.xml`, `robots.txt`, `.nojekyll` – hosting and SEO files
+
+## Directory v1 editorial workflow
+
+This development branch adds a practical three-step workflow to every listing. Edit `data/guides.json` (one entry per exact tool name) and `data/pricing-reviewed.json` (only verified plan summaries and official citations). Run `python3 scripts/build.py` and `python3 scripts/test.py` after edits. Pricing information is indicative. Listings without a recent source-backed review explicitly show "Plan review pending"; review these before real launch. Guides are example starting points, not independently tested product walkthroughs. Preserve the published demo until release approval.
+

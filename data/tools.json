@@ -11,7 +11,17 @@
       "Drafting and editing",
       "File analysis"
     ],
-    "slug": "chatgpt"
+    "slug": "chatgpt",
+    "example": "Draft a campaign brief",
+    "steps": [
+      "Start a chat and describe the audience, goal and output format",
+      "Provide factual source material or attach a non-sensitive reference file if supported",
+      "Ask for a draft, then revise the tone and verify factual claims"
+    ],
+    "pricing_review": {
+      "plans": "Free access; paid consumer plans include Go, Plus and Pro. Business and Enterprise options also exist. API billing is separate.",
+      "source": "https://openai.com/business/pricing/"
+    }
   },
   {
     "category": "AI Assistants",
@@ -25,7 +35,17 @@
       "Reasoning",
       "Code assistance"
     ],
-    "slug": "claude"
+    "slug": "claude",
+    "example": "Summarize a long report",
+    "steps": [
+      "Open a conversation and add the report if file upload is available",
+      "Ask for key findings with page references and unresolved questions",
+      "Check the cited passages before sharing the summary"
+    ],
+    "pricing_review": {
+      "plans": "Free access; paid individual plans include Pro and Max. Team and Enterprise options are available. API usage has separate billing.",
+      "source": "https://claude.com/pricing"
+    }
   },
   {
     "category": "AI Assistants",
@@ -39,7 +59,14 @@
       "Writing help",
       "Planning and research"
     ],
-    "slug": "gemini"
+    "slug": "gemini",
+    "example": "Plan a week of content",
+    "steps": [
+      "Describe the brand, channel and publishing dates in a chat",
+      "Provide examples or supporting images when available",
+      "Request a table of ideas and confirm facts and calendar constraints"
+    ],
+    "pricing_review": null
   },
   {
     "category": "AI Assistants",
@@ -53,7 +80,14 @@
       "Content creation",
       "Microsoft integrations"
     ],
-    "slug": "microsoft-copilot"
+    "slug": "microsoft-copilot",
+    "example": "Research a business topic",
+    "steps": [
+      "Enter a focused question and specify the location or industry",
+      "Ask for sources and compare the results with the original pages",
+      "Turn the checked findings into a short action list"
+    ],
+    "pricing_review": null
   },
   {
     "category": "AI Assistants",
@@ -67,7 +101,14 @@
       "Follow-up questions",
       "Topic discovery"
     ],
-    "slug": "perplexity"
+    "slug": "perplexity",
+    "example": "Research competitor products",
+    "steps": [
+      "Ask a specific comparative question including the market and date",
+      "Open the referenced sources and ask follow-up questions about gaps",
+      "Save the primary-source links and write a verified comparison"
+    ],
+    "pricing_review": null
   },
   {
     "category": "AI Assistants",
@@ -81,7 +122,14 @@
       "Custom bots",
       "Conversation history"
     ],
-    "slug": "poe"
+    "slug": "poe",
+    "example": "Compare model responses",
+    "steps": [
+      "Choose an available bot and prepare one consistent prompt",
+      "Run the same prompt in another bot if your allowance permits",
+      "Compare correctness and usefulness before choosing a model"
+    ],
+    "pricing_review": null
   },
   {
     "category": "AI Assistants",
@@ -95,7 +143,14 @@
       "Writing support",
       "Reasoning"
     ],
-    "slug": "mistral-le-chat"
+    "slug": "mistral-le-chat",
+    "example": "Draft a client summary",
+    "steps": [
+      "Enter the background, objective and desired length",
+      "Ask for a concise summary and flag assumptions",
+      "Revise the answer against your original notes"
+    ],
+    "pricing_review": null
   },
   {
     "category": "AI Assistants",
@@ -109,7 +164,14 @@
       "Code generation",
       "Mathematical reasoning"
     ],
-    "slug": "deepseek"
+    "slug": "deepseek",
+    "example": "Explain an error message",
+    "steps": [
+      "Paste a minimal reproducible code example without credentials",
+      "Ask for the likely cause and a small proposed fix",
+      "Run tests locally and inspect changes before applying"
+    ],
+    "pricing_review": null
   },
   {
     "category": "AI Assistants",
@@ -123,7 +185,14 @@
       "AI conversation",
       "Open-model experimentation"
     ],
-    "slug": "huggingchat"
+    "slug": "huggingchat",
+    "example": "Explore a model",
+    "steps": [
+      "Choose an available model suited to a simple task",
+      "Submit a test question with a known answer",
+      "Compare the response with the source and check model limitations"
+    ],
+    "pricing_review": null
   },
   {
     "category": "AI Assistants",
@@ -137,7 +206,14 @@
       "Model choice",
       "Privacy-focused access"
     ],
-    "slug": "duck-ai"
+    "slug": "duck-ai",
+    "example": "Explore a topic in chat",
+    "steps": [
+      "Open the chat and pick an available model",
+      "Ask a narrow question without personal or confidential data",
+      "Verify factual claims against trusted sources"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Writing & Content",
@@ -151,7 +227,14 @@
       "Content campaigns",
       "Draft generation"
     ],
-    "slug": "jasper"
+    "slug": "jasper",
+    "example": "Build an on-brand campaign",
+    "steps": [
+      "Prepare approved brand voice examples and campaign goals",
+      "Choose a content workflow and supply the brief",
+      "Review variants for factual accuracy and brand fit"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Writing & Content",
@@ -165,7 +248,14 @@
       "GTM workflows",
       "Content repurposing"
     ],
-    "slug": "copy-ai"
+    "slug": "copy-ai",
+    "example": "Repurpose a sales brief",
+    "steps": [
+      "Collect approved product positioning and audience information",
+      "Use a suitable workflow to create draft channel copy",
+      "Review each draft and remove unsupported sales claims"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Writing & Content",
@@ -179,7 +269,14 @@
       "Content optimization",
       "Search visibility insights"
     ],
-    "slug": "writesonic"
+    "slug": "writesonic",
+    "example": "Draft a search-focused article",
+    "steps": [
+      "Choose a topic and search intent using your keyword research",
+      "Generate an outline and article draft using verified sources",
+      "Edit for originality, accuracy and useful examples before publishing"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Writing & Content",
@@ -193,7 +290,14 @@
       "Tone guidance",
       "Rewrite assistance"
     ],
-    "slug": "grammarly"
+    "slug": "grammarly",
+    "example": "Polish an email",
+    "steps": [
+      "Paste or open a draft in the editor or supported integration",
+      "Review spelling, clarity and tone suggestions individually",
+      "Accept only changes that preserve your intended meaning"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Writing & Content",
@@ -207,7 +311,14 @@
       "Grammar checking",
       "Summarization"
     ],
-    "slug": "quillbot"
+    "slug": "quillbot",
+    "example": "Rewrite a paragraph",
+    "steps": [
+      "Enter text you own or are authorized to edit",
+      "Choose a rewriting mode and compare the suggestions",
+      "Check meaning, citations and wording before using the output"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Writing & Content",
@@ -221,7 +332,14 @@
       "Tone adjustment",
       "Text suggestions"
     ],
-    "slug": "wordtune"
+    "slug": "wordtune",
+    "example": "Make a paragraph more concise",
+    "steps": [
+      "Provide your own draft sentence or passage",
+      "Try rewrite options for tone and brevity",
+      "Select and edit the version that preserves the original intent"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Writing & Content",
@@ -235,7 +353,14 @@
       "Scene development",
       "Prose expansion"
     ],
-    "slug": "sudowrite"
+    "slug": "sudowrite",
+    "example": "Develop an original story scene",
+    "steps": [
+      "Describe your original characters, setting and scene goal",
+      "Generate brainstorming or expansion suggestions",
+      "Keep useful ideas and rewrite to match your story voice"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Writing & Content",
@@ -249,7 +374,14 @@
       "Tone selection",
       "Text generation"
     ],
-    "slug": "rytr"
+    "slug": "rytr",
+    "example": "Draft a product description",
+    "steps": [
+      "Choose an appropriate writing task and tone",
+      "Enter verified features and the target audience",
+      "Review the draft and remove invented benefits"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Writing & Content",
@@ -263,7 +395,14 @@
       "Audience messaging",
       "Copy insights"
     ],
-    "slug": "anyword"
+    "slug": "anyword",
+    "example": "Explore ad-copy angles",
+    "steps": [
+      "Supply the actual offer, audience and advertiser restrictions",
+      "Generate several copy variants for comparison",
+      "Treat predicted scores as estimates and validate with real campaign results"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Writing & Content",
@@ -277,7 +416,14 @@
       "Style suggestions",
       "Language support"
     ],
-    "slug": "languagetool"
+    "slug": "languagetool",
+    "example": "Proofread multilingual copy",
+    "steps": [
+      "Select the correct language and paste your draft",
+      "Review grammar and style suggestions",
+      "Keep regional spelling and terminology consistent"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Image Generation",
@@ -291,7 +437,17 @@
       "Image variations",
       "Style exploration"
     ],
-    "slug": "midjourney"
+    "slug": "midjourney",
+    "example": "Create original concept art",
+    "steps": [
+      "Describe subject, composition, lighting and visual style in a prompt",
+      "Generate variations and choose the strongest original result",
+      "Refine the image and check usage terms before commercial work"
+    ],
+    "pricing_review": {
+      "plans": "Paid subscription tiers include Basic, Standard, Pro and Mega; compare current generation allowances and usage terms.",
+      "source": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans?isappinstalled=0"
+    }
   },
   {
     "category": "Image Generation",
@@ -305,7 +461,14 @@
       "Generative fill",
       "Visual editing"
     ],
-    "slug": "adobe-firefly"
+    "slug": "adobe-firefly",
+    "example": "Edit a product background",
+    "steps": [
+      "Upload an image you have permission to use or start with a prompt",
+      "Select the area to change and describe the desired background",
+      "Review edges and product accuracy before exporting"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Image Generation",
@@ -319,7 +482,14 @@
       "Canvas editing",
       "Visual styles"
     ],
-    "slug": "leonardo-ai"
+    "slug": "leonardo-ai",
+    "example": "Design a campaign visual",
+    "steps": [
+      "Write a prompt for the desired subject and visual format",
+      "Choose suitable generation settings and explore variations",
+      "Refine and inspect the image before use"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Image Generation",
@@ -333,7 +503,14 @@
       "Typography",
       "Image editing"
     ],
-    "slug": "ideogram"
+    "slug": "ideogram",
+    "example": "Design a poster with lettering",
+    "steps": [
+      "Write the exact short phrase and describe the poster composition",
+      "Generate variations with typography in mind",
+      "Check every letter and correct the final layout"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Image Generation",
@@ -347,7 +524,14 @@
       "Image generation",
       "Style consistency"
     ],
-    "slug": "recraft"
+    "slug": "recraft",
+    "example": "Develop a vector icon concept",
+    "steps": [
+      "Describe the icon shape, brand palette and desired style",
+      "Use an appropriate vector or image generation option",
+      "Inspect the resulting shapes and export in a suitable format"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Image Generation",
@@ -361,7 +545,14 @@
       "Design templates",
       "AI-assisted creation"
     ],
-    "slug": "playground"
+    "slug": "playground",
+    "example": "Create a social graphic",
+    "steps": [
+      "Choose a design or start with a visual brief",
+      "Set your message, layout and imagery with the editing controls",
+      "Confirm text clarity and export at the required dimensions"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Image Generation",
@@ -375,7 +566,14 @@
       "Cleanup",
       "Image generation"
     ],
-    "slug": "clipdrop"
+    "slug": "clipdrop",
+    "example": "Remove a photo background",
+    "steps": [
+      "Upload an authorized photo into a suitable editing tool",
+      "Apply removal or cleanup to the intended areas",
+      "Inspect edges and save a transparent or replacement background image"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Image Generation",
@@ -389,7 +587,14 @@
       "Enhancement",
       "Real-time creative tools"
     ],
-    "slug": "krea"
+    "slug": "krea",
+    "example": "Explore visual directions",
+    "steps": [
+      "Start with an original prompt or reference image you can use",
+      "Adjust the composition and creative settings as you iterate",
+      "Choose the strongest version and inspect enhancement artifacts"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Image Generation",
@@ -403,7 +608,14 @@
       "Model-based editing",
       "Local workflows"
     ],
-    "slug": "stable-diffusion"
+    "slug": "stable-diffusion",
+    "example": "Generate locally hosted artwork",
+    "steps": [
+      "Choose a compatible model and interface with terms that permit your use",
+      "Set a prompt, dimensions and seed, then generate test images",
+      "Review results and track the model license and hardware cost"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Image Generation",
@@ -417,7 +629,14 @@
       "Product scenes",
       "Batch workflows"
     ],
-    "slug": "photoroom"
+    "slug": "photoroom",
+    "example": "Prepare marketplace product photos",
+    "steps": [
+      "Upload your product photo and choose background removal",
+      "Pick a neutral or branded scene while preserving the product",
+      "Check colour, scale and edges before exporting"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Video",
@@ -431,7 +650,14 @@
       "Image-to-video",
       "Editing tools"
     ],
-    "slug": "runway"
+    "slug": "runway",
+    "example": "Create a short motion clip",
+    "steps": [
+      "Start from an authorized still or original visual prompt",
+      "Describe the subject action and camera movement",
+      "Generate a short clip and review continuity and distortions"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Video",
@@ -445,7 +671,14 @@
       "Image animation",
       "Video effects"
     ],
-    "slug": "pika"
+    "slug": "pika",
+    "example": "Animate an original illustration",
+    "steps": [
+      "Upload a permitted still or write a video prompt",
+      "Describe a single clear motion or effect",
+      "Preview variations and choose a clip without distracting artifacts"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Video",
@@ -459,7 +692,14 @@
       "Text-to-video",
       "Creative generation"
     ],
-    "slug": "luma-dream-machine"
+    "slug": "luma-dream-machine",
+    "example": "Prototype a cinematic shot",
+    "steps": [
+      "Choose a reference image or original text prompt",
+      "Describe movement, scene and visual mood",
+      "Review the generated clip before assembling a sequence"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Video",
@@ -473,7 +713,14 @@
       "Image-to-video",
       "Motion generation"
     ],
-    "slug": "kling-ai"
+    "slug": "kling-ai",
+    "example": "Test image-to-video motion",
+    "steps": [
+      "Prepare a reference image and describe the intended motion",
+      "Keep the first generation short and compare variants",
+      "Check subject identity and frame consistency"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Video",
@@ -487,7 +734,14 @@
       "Video translation",
       "Script-to-video"
     ],
-    "slug": "heygen"
+    "slug": "heygen",
+    "example": "Produce an explainer script video",
+    "steps": [
+      "Draft a verified script and select an authorized presenter or avatar",
+      "Choose voice and language options and preview the timing",
+      "Review pronunciation, consent and captions before export"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Video",
@@ -501,7 +755,14 @@
       "Script-to-video",
       "Multilingual production"
     ],
-    "slug": "synthesia"
+    "slug": "synthesia",
+    "example": "Create training video slides",
+    "steps": [
+      "Split the approved script into short scenes",
+      "Choose appropriate presenter, layouts and language settings",
+      "Preview pacing, pronunciation and caption accuracy"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Video",
@@ -515,7 +776,14 @@
       "Captions",
       "Audio cleanup"
     ],
-    "slug": "descript"
+    "slug": "descript",
+    "example": "Edit a recorded interview",
+    "steps": [
+      "Import an authorized audio or video recording",
+      "Review the transcript and make edits against the original context",
+      "Check audio continuity and export the final version"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Video",
@@ -529,7 +797,14 @@
       "Automatic captions",
       "Creative effects"
     ],
-    "slug": "capcut"
+    "slug": "capcut",
+    "example": "Edit a vertical social video",
+    "steps": [
+      "Import your footage and set the intended aspect ratio",
+      "Trim clips, add captions and adjust layout",
+      "Review caption accuracy and music usage rights before export"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Video",
@@ -543,7 +818,14 @@
       "Automatic captions",
       "Video reframing"
     ],
-    "slug": "opusclip"
+    "slug": "opusclip",
+    "example": "Find short clips from a longer recording",
+    "steps": [
+      "Import a recording you have rights to use",
+      "Review suggested clips and adjust framing and cuts",
+      "Check that captions and quotes retain their context"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Video",
@@ -557,7 +839,14 @@
       "Subtitles",
       "AI-assisted tools"
     ],
-    "slug": "veed"
+    "slug": "veed",
+    "example": "Add captions to a video",
+    "steps": [
+      "Upload a permitted video and generate or import captions",
+      "Correct text and timing using the editor",
+      "Review the exported clip at its intended aspect ratio"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Coding",
@@ -571,7 +860,17 @@
       "Code chat",
       "Development assistance"
     ],
-    "slug": "github-copilot"
+    "slug": "github-copilot",
+    "example": "Implement a small code change",
+    "steps": [
+      "Enable Copilot in a supported editor and open a project you can edit",
+      "Provide a specific function requirement and review the suggested code",
+      "Run tests and inspect security and licensing implications"
+    ],
+    "pricing_review": {
+      "plans": "Free access with limits; paid individual, Business and Enterprise offerings are available. Check AI credit allowances.",
+      "source": "https://github.com/features/copilot/plans"
+    }
   },
   {
     "category": "Coding",
@@ -585,7 +884,14 @@
       "Multi-file edits",
       "Code completion"
     ],
-    "slug": "cursor"
+    "slug": "cursor",
+    "example": "Fix a bug in a repository",
+    "steps": [
+      "Open the authorized project and identify a minimal failing case",
+      "Ask for a scoped change and review the proposed diff",
+      "Run the relevant tests before committing"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Coding",
@@ -599,7 +905,14 @@
       "Context-aware coding",
       "Agent workflows"
     ],
-    "slug": "windsurf"
+    "slug": "windsurf",
+    "example": "Refactor a code module",
+    "steps": [
+      "Open a project with a clean working state",
+      "Tell the coding assistant which module to improve and what behavior must remain unchanged",
+      "Inspect each change and run the test suite"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Coding",
@@ -613,7 +926,14 @@
       "AI coding",
       "Project deployment"
     ],
-    "slug": "replit"
+    "slug": "replit",
+    "example": "Prototype a small web app",
+    "steps": [
+      "Create a workspace with the desired project type",
+      "Describe the core features and iterate on the generated code",
+      "Test behavior and check deployment settings before sharing"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Coding",
@@ -627,7 +947,14 @@
       "AI chat",
       "Team workflows"
     ],
-    "slug": "tabnine"
+    "slug": "tabnine",
+    "example": "Complete a function in your IDE",
+    "steps": [
+      "Install the supported integration and configure the permitted account",
+      "Write a small function signature and review code suggestions",
+      "Run unit tests and avoid exposing secrets"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Coding",
@@ -641,7 +968,14 @@
       "Cloud guidance",
       "Development workflows"
     ],
-    "slug": "amazon-q-developer"
+    "slug": "amazon-q-developer",
+    "example": "Understand an application issue",
+    "steps": [
+      "Use an authorized development environment and describe the problem",
+      "Ask for guidance limited to relevant code or cloud configuration",
+      "Verify suggested changes in a safe environment"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Coding",
@@ -655,7 +989,14 @@
       "Model configuration",
       "Code chat"
     ],
-    "slug": "continue"
+    "slug": "continue",
+    "example": "Configure a model in an editor",
+    "steps": [
+      "Install Continue and select an approved local or hosted model",
+      "Configure the model connection without committing secrets",
+      "Try code chat on a small file and test the suggested edits"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Coding",
@@ -669,7 +1010,14 @@
       "Code generation",
       "Web app iteration"
     ],
-    "slug": "v0"
+    "slug": "v0",
+    "example": "Prototype a landing page UI",
+    "steps": [
+      "Describe the intended audience, layout and interactions",
+      "Iterate on the generated interface and inspect responsive behavior",
+      "Review code and accessibility before integrating"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Coding",
@@ -683,7 +1031,14 @@
       "Browser development",
       "Code editing"
     ],
-    "slug": "bolt-new"
+    "slug": "bolt-new",
+    "example": "Build a web app prototype",
+    "steps": [
+      "Describe features and data requirements in a focused prompt",
+      "Run and inspect the generated project in the browser",
+      "Fix errors and test key interactions before deploying"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Coding",
@@ -697,7 +1052,14 @@
       "Visual iteration",
       "Code-backed projects"
     ],
-    "slug": "lovable"
+    "slug": "lovable",
+    "example": "Prototype a directory interface",
+    "steps": [
+      "Describe the screens and required search or filter behavior",
+      "Iterate on the generated app and verify data and interaction flows",
+      "Inspect permissions, mobile layout and deployment settings"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Audio & Voice",
@@ -711,7 +1073,14 @@
       "Voice design",
       "Audio tools"
     ],
-    "slug": "elevenlabs"
+    "slug": "elevenlabs",
+    "example": "Generate an original narration",
+    "steps": [
+      "Prepare a script and choose an authorized voice",
+      "Generate a short sample and adjust delivery or pronunciation",
+      "Review audio and applicable usage rights before export"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Audio & Voice",
@@ -725,7 +1094,14 @@
       "Voice editing",
       "Narration"
     ],
-    "slug": "murf"
+    "slug": "murf",
+    "example": "Record a voiceover draft",
+    "steps": [
+      "Paste an original script and choose an available narrator",
+      "Adjust pauses, emphasis and pronunciation",
+      "Listen through and export only the approved version"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Audio & Voice",
@@ -739,7 +1115,14 @@
       "Document listening",
       "Voice options"
     ],
-    "slug": "speechify"
+    "slug": "speechify",
+    "example": "Listen to a document",
+    "steps": [
+      "Open or import a document you are allowed to process",
+      "Choose a voice and playback speed",
+      "Follow along and correct any reading errors when needed"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Audio & Voice",
@@ -753,7 +1136,14 @@
       "Prompt-driven creation",
       "Song experimentation"
     ],
-    "slug": "suno"
+    "slug": "suno",
+    "example": "Create an original song concept",
+    "steps": [
+      "Describe an original theme and genre using your own lyrics or instructions",
+      "Generate an original concept and listen to variations",
+      "Check quality and commercial-use terms before publishing"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Audio & Voice",
@@ -767,7 +1157,14 @@
       "Audio creation",
       "Creative controls"
     ],
-    "slug": "udio"
+    "slug": "udio",
+    "example": "Explore an original music idea",
+    "steps": [
+      "Describe a genre, mood and original theme without copying an existing song",
+      "Generate and compare short original musical ideas",
+      "Review the result and rights before sharing"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Audio & Voice",
@@ -781,7 +1178,14 @@
       "Noise processing",
       "Loudness normalization"
     ],
-    "slug": "auphonic"
+    "slug": "auphonic",
+    "example": "Level a podcast recording",
+    "steps": [
+      "Upload an authorized speech recording and select a suitable loudness target",
+      "Apply leveling and noise-processing settings conservatively",
+      "Compare the processed audio with the source before export"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Audio & Voice",
@@ -795,7 +1199,14 @@
       "Meeting notes",
       "Call assistance"
     ],
-    "slug": "krisp"
+    "slug": "krisp",
+    "example": "Reduce background sound on a call",
+    "steps": [
+      "Choose the correct audio device in your meeting setup",
+      "Enable the available noise reduction and run a test call",
+      "Check voice clarity and obtain consent for any recording or notes"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Audio & Voice",
@@ -809,7 +1220,14 @@
       "Soundboard",
       "Real-time processing"
     ],
-    "slug": "voicemod"
+    "slug": "voicemod",
+    "example": "Preview a voice effect",
+    "steps": [
+      "Set the authorized microphone and select a voice effect",
+      "Test the output privately and adjust the effect intensity",
+      "Use it transparently and avoid impersonating others"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Audio & Voice",
@@ -823,7 +1241,14 @@
       "Audio transcription",
       "Translation"
     ],
-    "slug": "whisper"
+    "slug": "whisper",
+    "example": "Transcribe an interview",
+    "steps": [
+      "Choose an appropriate local transcription setup",
+      "Run transcription on an audio file you are allowed to process",
+      "Correct names and timestamps against the recording"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Audio & Voice",
@@ -837,7 +1262,14 @@
       "Recording",
       "Audio preparation"
     ],
-    "slug": "adobe-podcast"
+    "slug": "adobe-podcast",
+    "example": "Clean spoken audio",
+    "steps": [
+      "Upload an authorized speech recording",
+      "Apply speech enhancement and compare it with the original",
+      "Reduce processing if speech sounds unnatural and export"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Automation",
@@ -851,7 +1283,17 @@
       "Triggers and actions",
       "AI-enabled workflows"
     ],
-    "slug": "zapier"
+    "slug": "zapier",
+    "example": "Save form submissions to a sheet",
+    "steps": [
+      "Choose a form submission trigger and a spreadsheet action",
+      "Connect only authorized accounts and map test fields",
+      "Test using dummy data before enabling the workflow"
+    ],
+    "pricing_review": {
+      "plans": "Free access with task limits; Professional, Team and Enterprise paid tiers. Compare current task allowances and premium features.",
+      "source": "https://zapier.com/pricing"
+    }
   },
   {
     "category": "Automation",
@@ -865,7 +1307,17 @@
       "Data mapping",
       "App integrations"
     ],
-    "slug": "make"
+    "slug": "make",
+    "example": "Automate a weekly spreadsheet update",
+    "steps": [
+      "Create a scenario with a trigger and the relevant app modules",
+      "Map fields and use sample records to inspect each step",
+      "Add error handling and activate only after a successful test"
+    ],
+    "pricing_review": {
+      "plans": "Free access with limited credits. Core, Pro, Teams and Enterprise options cover larger or more complex workflows.",
+      "source": "https://www.make.com/pricing?billing=yearly"
+    }
   },
   {
     "category": "Automation",
@@ -879,7 +1331,17 @@
       "API integration",
       "Self-hosting"
     ],
-    "slug": "n8n"
+    "slug": "n8n",
+    "example": "Create a workflow from a webhook",
+    "steps": [
+      "Set up an authorized cloud or self-hosted instance",
+      "Configure a webhook and a transformation using test data",
+      "Check credential storage, errors and execution limits before activating"
+    ],
+    "pricing_review": {
+      "plans": "Community Edition can be self-hosted under applicable terms; cloud and advanced business features have paid plans. Hosting costs may apply.",
+      "source": "https://n8n.io/pricing/"
+    }
   },
   {
     "category": "Automation",
@@ -893,7 +1355,14 @@
       "Desktop automation",
       "Microsoft connectors"
     ],
-    "slug": "power-automate"
+    "slug": "power-automate",
+    "example": "Route an internal request for approval",
+    "steps": [
+      "Choose a supported form or message trigger",
+      "Configure an approval and destination with authorized accounts",
+      "Test both approval and rejection paths before enabling"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Automation",
@@ -907,7 +1376,14 @@
       "Device integrations",
       "Trigger actions"
     ],
-    "slug": "ifttt"
+    "slug": "ifttt",
+    "example": "Build a simple two-app automation",
+    "steps": [
+      "Choose a supported trigger and action in an applet",
+      "Grant only the permissions needed and set the trigger details",
+      "Test the applet and disable it if results are unexpected"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Automation",
@@ -921,7 +1397,14 @@
       "Code steps",
       "API integrations"
     ],
-    "slug": "pipedream"
+    "slug": "pipedream",
+    "example": "Process a test API event",
+    "steps": [
+      "Create a workflow with a test webhook or supported event trigger",
+      "Map the event and add a code or integration step",
+      "Verify logs, authentication and error paths before deployment"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Automation",
@@ -935,7 +1418,14 @@
       "App integrations",
       "Self-hosting"
     ],
-    "slug": "activepieces"
+    "slug": "activepieces",
+    "example": "Sync two work applications",
+    "steps": [
+      "Create a flow using an authorized trigger and action",
+      "Map example inputs and add a conditional check where needed",
+      "Test the flow and confirm what data it writes"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Automation",
@@ -949,7 +1439,14 @@
       "Data extraction",
       "AI steps"
     ],
-    "slug": "gumloop"
+    "slug": "gumloop",
+    "example": "Extract structured data from sample documents",
+    "steps": [
+      "Start a workflow with a supported input and a structured extraction step",
+      "Use non-sensitive sample documents and specify output columns",
+      "Validate the extracted fields before connecting production data"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Automation",
@@ -963,7 +1460,14 @@
       "Data extraction",
       "Workflow templates"
     ],
-    "slug": "bardeen"
+    "slug": "bardeen",
+    "example": "Reduce a repetitive browser task",
+    "steps": [
+      "Identify a manual browser task and choose an appropriate workflow",
+      "Test the steps on records you have permission to access",
+      "Review every output and avoid unauthorized or bulk outreach"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Automation",
@@ -977,7 +1481,14 @@
       "Workflow orchestration",
       "Process automation"
     ],
-    "slug": "workato"
+    "slug": "workato",
+    "example": "Prototype a business integration",
+    "steps": [
+      "Define a source event, destination and access requirements",
+      "Configure a recipe with authorized connectors and test records",
+      "Review logging, retries and approvals before production use"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Marketing & SEO",
@@ -991,7 +1502,14 @@
       "Search analysis",
       "Content planning"
     ],
-    "slug": "surfer"
+    "slug": "surfer",
+    "example": "Review an article draft",
+    "steps": [
+      "Select the target keyword and intended search market",
+      "Compare the draft with relevant content recommendations",
+      "Use editorial judgment rather than chasing a score"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Marketing & SEO",
@@ -1005,7 +1523,14 @@
       "Site audits",
       "Competitor analysis"
     ],
-    "slug": "semrush"
+    "slug": "semrush",
+    "example": "Research a site’s search opportunities",
+    "steps": [
+      "Choose a target market and enter your domain or seed keyword",
+      "Review keyword intent and competitor data, then note limitations",
+      "Prioritize relevant queries and verify against Search Console when available"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Marketing & SEO",
@@ -1019,7 +1544,14 @@
       "Keyword research",
       "Site audit"
     ],
-    "slug": "ahrefs"
+    "slug": "ahrefs",
+    "example": "Find backlink and content opportunities",
+    "steps": [
+      "Enter a domain or keyword in the relevant research tool",
+      "Review referring pages or ranking content and check relevance",
+      "Build an actionable list without assuming reported metrics are exact"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Marketing & SEO",
@@ -1033,7 +1565,14 @@
       "Content briefs",
       "Text optimization"
     ],
-    "slug": "frase"
+    "slug": "frase",
+    "example": "Create a content outline",
+    "steps": [
+      "Enter a target query and review relevant search results",
+      "Create a brief that covers reader questions and original evidence",
+      "Review sources and refine the outline before writing"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Marketing & SEO",
@@ -1047,7 +1586,14 @@
       "Content planning",
       "Content optimization"
     ],
-    "slug": "marketmuse"
+    "slug": "marketmuse",
+    "example": "Plan a topic cluster",
+    "steps": [
+      "Provide the subject or website context as supported",
+      "Review related concepts and identify meaningful gaps",
+      "Map each chosen topic to user intent and existing pages"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Marketing & SEO",
@@ -1061,7 +1607,14 @@
       "Creative templates",
       "Campaign ideation"
     ],
-    "slug": "adcreative-ai"
+    "slug": "adcreative-ai",
+    "example": "Explore ad visual concepts",
+    "steps": [
+      "Provide approved product assets, offer and format",
+      "Generate creative variants and select promising directions",
+      "Check offer accuracy, brand consistency and platform policy"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Marketing & SEO",
@@ -1075,7 +1628,14 @@
       "Visual content",
       "Caption writing"
     ],
-    "slug": "predis-ai"
+    "slug": "predis-ai",
+    "example": "Create a social post draft",
+    "steps": [
+      "Enter an approved topic, audience and campaign intent",
+      "Generate visual and caption options for a chosen channel",
+      "Review copy and imagery before scheduling or publishing"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Marketing & SEO",
@@ -1089,7 +1649,14 @@
       "Scheduling",
       "Content creation"
     ],
-    "slug": "ocoya"
+    "slug": "ocoya",
+    "example": "Prepare a content calendar",
+    "steps": [
+      "Connect approved social profiles only if needed and plan posting themes",
+      "Draft a set of captions and creatives in the workflow",
+      "Review dates and content before authorizing scheduled posts"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Marketing & SEO",
@@ -1103,7 +1670,14 @@
       "Content planning",
       "AI assistance"
     ],
-    "slug": "buffer"
+    "slug": "buffer",
+    "example": "Plan a week of social posts",
+    "steps": [
+      "Choose the intended channels and collect approved content",
+      "Prepare drafts with correct links and posting times",
+      "Review the queue and schedule only authorized posts"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Marketing & SEO",
@@ -1117,7 +1691,14 @@
       "Marketing workflows",
       "Content assistance"
     ],
-    "slug": "hubspot"
+    "slug": "hubspot",
+    "example": "Organize inbound leads",
+    "steps": [
+      "Create or connect an authorized CRM workspace",
+      "Define lifecycle stages and import permitted sample contacts",
+      "Test routing and reporting before handling real leads"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Productivity",
@@ -1131,7 +1712,14 @@
       "Databases",
       "AI assistance"
     ],
-    "slug": "notion"
+    "slug": "notion",
+    "example": "Build a project knowledge base",
+    "steps": [
+      "Create a page or database and define useful fields",
+      "Add approved content and use AI assistance for draft summaries if available",
+      "Verify source notes and sharing permissions"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Productivity",
@@ -1145,7 +1733,14 @@
       "Documents",
       "AI assistance"
     ],
-    "slug": "clickup"
+    "slug": "clickup",
+    "example": "Organize team deliverables",
+    "steps": [
+      "Create a project structure and add agreed tasks",
+      "Set owners and dates and use AI drafting if available",
+      "Review permissions and confirm assignments with the team"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Productivity",
@@ -1159,7 +1754,14 @@
       "Task scheduling",
       "Project organization"
     ],
-    "slug": "motion"
+    "slug": "motion",
+    "example": "Plan tasks around calendar events",
+    "steps": [
+      "Connect an authorized calendar and list tasks with estimates and deadlines",
+      "Review proposed scheduling against real availability",
+      "Adjust priorities manually where conflicts remain"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Productivity",
@@ -1173,7 +1775,14 @@
       "Calendar integration",
       "Time blocking"
     ],
-    "slug": "reclaim-ai"
+    "slug": "reclaim-ai",
+    "example": "Reserve time for recurring work",
+    "steps": [
+      "Connect an authorized calendar and define a flexible habit",
+      "Set duration and scheduling constraints",
+      "Review the placed time blocks and adjust conflicts"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Productivity",
@@ -1187,7 +1796,14 @@
       "Meeting summaries",
       "Collaboration"
     ],
-    "slug": "otter-ai"
+    "slug": "otter-ai",
+    "example": "Summarize a meeting",
+    "steps": [
+      "Obtain permission and add a supported recording or meeting",
+      "Review the generated transcript and correct speaker names",
+      "Confirm action items with participants before sharing"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Productivity",
@@ -1201,7 +1817,14 @@
       "Summaries",
       "Conversation search"
     ],
-    "slug": "fireflies-ai"
+    "slug": "fireflies-ai",
+    "example": "Search meeting decisions",
+    "steps": [
+      "Use an authorized meeting recording with participant consent",
+      "Review transcription and search for decisions or key terms",
+      "Verify the surrounding context before sharing action items"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Productivity",
@@ -1215,7 +1838,14 @@
       "AI summaries",
       "Follow-up notes"
     ],
-    "slug": "fathom"
+    "slug": "fathom",
+    "example": "Capture meeting action items",
+    "steps": [
+      "Enable recording only with participant consent",
+      "Review the resulting summary against the conversation",
+      "Confirm owners and due dates before sending follow-ups"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Productivity",
@@ -1229,7 +1859,14 @@
       "AI search",
       "Knowledge organization"
     ],
-    "slug": "mem"
+    "slug": "mem",
+    "example": "Organize reference notes",
+    "steps": [
+      "Add your own non-sensitive notes and meaningful titles",
+      "Use search or AI assistance to retrieve a relevant note",
+      "Check original notes and correct inaccurate summaries"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Productivity",
@@ -1243,7 +1880,14 @@
       "Project views",
       "AI agents"
     ],
-    "slug": "taskade"
+    "slug": "taskade",
+    "example": "Plan a team project",
+    "steps": [
+      "Create a project with clear deliverables and a task list",
+      "Add milestones and try AI-assisted planning if supported",
+      "Verify responsibilities, deadlines and sharing settings"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Productivity",
@@ -1257,7 +1901,14 @@
       "Transcription",
       "Conversation insights"
     ],
-    "slug": "read-ai"
+    "slug": "read-ai",
+    "example": "Review meeting insights",
+    "steps": [
+      "Use an authorized meeting with participant consent",
+      "Review transcript and summary for the decision points",
+      "Confirm context and avoid treating automated scores as facts"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Research & Learning",
@@ -1271,7 +1922,14 @@
       "Summaries",
       "Study aids"
     ],
-    "slug": "notebooklm"
+    "slug": "notebooklm",
+    "example": "Create a study guide from sources",
+    "steps": [
+      "Add documents you are allowed to use to a notebook",
+      "Ask questions constrained to the sources and request a study outline",
+      "Check citations against the originals"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Research & Learning",
@@ -1285,7 +1943,14 @@
       "Research summaries",
       "Evidence extraction"
     ],
-    "slug": "elicit"
+    "slug": "elicit",
+    "example": "Find evidence for a research question",
+    "steps": [
+      "Enter a focused research question",
+      "Review relevant papers and extract the outcomes needed for comparison",
+      "Read the original methods and evidence before reaching conclusions"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Research & Learning",
@@ -1299,7 +1964,14 @@
       "Research answers",
       "Paper discovery"
     ],
-    "slug": "consensus"
+    "slug": "consensus",
+    "example": "Explore scientific evidence",
+    "steps": [
+      "Ask a focused research question",
+      "Inspect cited studies and their publication details",
+      "Compare limitations and avoid treating one result as consensus"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Research & Learning",
@@ -1313,7 +1985,14 @@
       "PDF assistance",
       "Research explanations"
     ],
-    "slug": "scispace"
+    "slug": "scispace",
+    "example": "Understand a technical paper",
+    "steps": [
+      "Open or upload a permitted paper",
+      "Ask about a specific passage or unfamiliar concept",
+      "Confirm the explanation against the paper and references"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Research & Learning",
@@ -1327,7 +2006,14 @@
       "Citation networks",
       "Collections"
     ],
-    "slug": "researchrabbit"
+    "slug": "researchrabbit",
+    "example": "Explore related publications",
+    "steps": [
+      "Start a collection from a known relevant paper",
+      "Explore connections and add promising studies",
+      "Read original abstracts and methods to judge relevance"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Research & Learning",
@@ -1341,7 +2027,14 @@
       "Citation exploration",
       "Research alerts"
     ],
-    "slug": "semantic-scholar"
+    "slug": "semantic-scholar",
+    "example": "Find publications on a topic",
+    "steps": [
+      "Search a focused term and filter by field or year",
+      "Inspect abstracts and citation links",
+      "Save relevant original papers for detailed reading"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Research & Learning",
@@ -1355,7 +2048,14 @@
       "Related literature",
       "Visual discovery"
     ],
-    "slug": "connected-papers"
+    "slug": "connected-papers",
+    "example": "Visualize related research",
+    "steps": [
+      "Enter a known paper or identifier to create a graph",
+      "Inspect closely related publications and their dates",
+      "Check the actual papers before drawing conclusions"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Research & Learning",
@@ -1369,7 +2069,14 @@
       "Data queries",
       "Mathematical solutions"
     ],
-    "slug": "wolfram-alpha"
+    "slug": "wolfram-alpha",
+    "example": "Check a math calculation",
+    "steps": [
+      "Enter a clear expression or data query with units",
+      "Inspect the computed result and available intermediate explanation",
+      "Verify assumptions and interpret the result in context"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Research & Learning",
@@ -1383,7 +2090,14 @@
       "Learning guidance",
       "Teaching tools"
     ],
-    "slug": "khanmigo"
+    "slug": "khanmigo",
+    "example": "Practice an unfamiliar concept",
+    "steps": [
+      "Select an authorized learning context and describe the concept",
+      "Work through guided questions without asking for a completed assignment",
+      "Check understanding by solving a similar example independently"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Research & Learning",
@@ -1397,7 +2111,14 @@
       "Passage explanations",
       "Follow-up questions"
     ],
-    "slug": "explainpaper"
+    "slug": "explainpaper",
+    "example": "Clarify a dense research passage",
+    "steps": [
+      "Upload or open a paper you are permitted to use",
+      "Select a confusing passage and request a plain-language explanation",
+      "Verify interpretation against the source text"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Design & Presentations",
@@ -1411,7 +2132,14 @@
       "AI creation",
       "Brand assets"
     ],
-    "slug": "canva"
+    "slug": "canva",
+    "example": "Create a branded social banner",
+    "steps": [
+      "Choose the required dimensions and import approved brand assets",
+      "Build the layout using templates or AI assistance where useful",
+      "Check readability and logo accuracy before export"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Design & Presentations",
@@ -1425,7 +2153,14 @@
       "Layout generation",
       "Web sharing"
     ],
-    "slug": "gamma"
+    "slug": "gamma",
+    "example": "Create a presentation outline",
+    "steps": [
+      "Provide a topic, audience and desired number of sections",
+      "Generate a draft deck and revise the structure and layout",
+      "Verify claims, accessibility and shared link settings"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Design & Presentations",
@@ -1439,7 +2174,14 @@
       "Presentation templates",
       "AI assistance"
     ],
-    "slug": "beautiful-ai"
+    "slug": "beautiful-ai",
+    "example": "Prepare a business presentation",
+    "steps": [
+      "Select an appropriate slide layout and write a concise outline",
+      "Add verified figures and use smart formatting to refine slides",
+      "Check chart labels and exported slide appearance"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Design & Presentations",
@@ -1453,7 +2195,14 @@
       "Team collaboration",
       "Deck templates"
     ],
-    "slug": "pitch"
+    "slug": "pitch",
+    "example": "Collaborate on a client deck",
+    "steps": [
+      "Create a presentation and add your approved outline",
+      "Assign review access and incorporate feedback",
+      "Check slides and permissions before sharing a final version"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Design & Presentations",
@@ -1467,7 +2216,14 @@
       "Presentation templates",
       "AI design"
     ],
-    "slug": "visme"
+    "slug": "visme",
+    "example": "Design an infographic",
+    "steps": [
+      "Collect verified numbers and an appropriate visual hierarchy",
+      "Choose an infographic template and customize labels and graphics",
+      "Check chart scale, source attribution and export readability"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Design & Presentations",
@@ -1481,7 +2237,14 @@
       "Prototyping",
       "Collaboration"
     ],
-    "slug": "figma"
+    "slug": "figma",
+    "example": "Prototype a mobile screen",
+    "steps": [
+      "Create a design file with a suitable frame",
+      "Build interface components and connect key prototype interactions",
+      "Test reading order, touch targets and navigation"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Design & Presentations",
@@ -1495,7 +2258,14 @@
       "Prompt-to-design",
       "Prototyping"
     ],
-    "slug": "uizard"
+    "slug": "uizard",
+    "example": "Turn an app concept into a wireframe",
+    "steps": [
+      "Describe the screens or provide a sketch you own",
+      "Generate and refine the layout into a clickable prototype",
+      "Test the intended user flow and adjust unclear controls"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Design & Presentations",
@@ -1509,7 +2279,14 @@
       "Website publishing",
       "AI-assisted design"
     ],
-    "slug": "framer"
+    "slug": "framer",
+    "example": "Prototype a marketing site",
+    "steps": [
+      "Set up a web design project and add page sections",
+      "Refine responsive layout and navigation using the editor",
+      "Check links, accessibility and SEO settings before publishing"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Design & Presentations",
@@ -1523,7 +2300,14 @@
       "Brand kits",
       "Design customization"
     ],
-    "slug": "looka"
+    "slug": "looka",
+    "example": "Explore a logo concept",
+    "steps": [
+      "Enter a brand name and design preferences",
+      "Compare logo directions and customize colours and typography",
+      "Check trademark availability and purchased asset rights"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Design & Presentations",
@@ -1537,7 +2321,14 @@
       "Text summarization",
       "Presentation assistance"
     ],
-    "slug": "slidesai"
+    "slug": "slidesai",
+    "example": "Convert notes into slides",
+    "steps": [
+      "Prepare an outline and use the supported presentation integration",
+      "Generate slides based on your source text",
+      "Edit content and verify visual layout before sharing"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Sales & Support",
@@ -1551,7 +2342,14 @@
       "Messaging",
       "Help center workflows"
     ],
-    "slug": "intercom"
+    "slug": "intercom",
+    "example": "Prototype support replies",
+    "steps": [
+      "Set up an authorized help centre or sandbox and add approved knowledge",
+      "Configure a narrow test support scenario",
+      "Review answers and escalation paths before enabling for customers"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Sales & Support",
@@ -1565,7 +2363,14 @@
       "Chatbots",
       "AI support"
     ],
-    "slug": "tidio"
+    "slug": "tidio",
+    "example": "Build a website support chatbot",
+    "steps": [
+      "Connect a test website or supported sandbox and define common questions",
+      "Create answers and handoff rules using approved information",
+      "Test greeting, error responses and human escalation"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Sales & Support",
@@ -1579,7 +2384,14 @@
       "Channel integrations",
       "Automation"
     ],
-    "slug": "manychat"
+    "slug": "manychat",
+    "example": "Build a consent-based chat flow",
+    "steps": [
+      "Choose an authorized messaging channel and define an opt-in trigger",
+      "Write short, accurate replies with a clear stop option",
+      "Test the flow and check the messaging platform rules"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Sales & Support",
@@ -1593,7 +2405,14 @@
       "Knowledge integration",
       "Workflow design"
     ],
-    "slug": "botpress"
+    "slug": "botpress",
+    "example": "Prototype a knowledge bot",
+    "steps": [
+      "Create a bot and import permitted reference material",
+      "Design a few representative conversation paths",
+      "Test correct answers, uncertain answers and handoffs"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Sales & Support",
@@ -1607,7 +2426,14 @@
       "Conversation design",
       "Knowledge bases"
     ],
-    "slug": "voiceflow"
+    "slug": "voiceflow",
+    "example": "Design a guided help assistant",
+    "steps": [
+      "Create a project and map a short conversation flow",
+      "Add approved knowledge and define fallback responses",
+      "Test sample conversations before connecting live channels"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Sales & Support",
@@ -1621,7 +2447,14 @@
       "Prospect research",
       "Outreach workflows"
     ],
-    "slug": "clay"
+    "slug": "clay",
+    "example": "Enrich a permitted business dataset",
+    "steps": [
+      "Prepare a small business list you are allowed to use",
+      "Configure relevant enrichment fields and check source coverage",
+      "Verify accuracy and lawful handling before using the data"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Sales & Support",
@@ -1635,7 +2468,14 @@
       "Sales engagement",
       "Workflow tools"
     ],
-    "slug": "apollo-io"
+    "slug": "apollo-io",
+    "example": "Research relevant business accounts",
+    "steps": [
+      "Define company-level criteria and search the available database",
+      "Review company details and verify against official sources",
+      "Respect consent, applicable law and platform rules before any outreach"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Sales & Support",
@@ -1649,7 +2489,14 @@
       "Writing suggestions",
       "Personalization assistance"
     ],
-    "slug": "lavender"
+    "slug": "lavender",
+    "example": "Improve an existing sales email",
+    "steps": [
+      "Provide a draft for an appropriately authorized recipient",
+      "Review suggestions for clarity and relevant personalization",
+      "Remove invented details and confirm the final wording"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Sales & Support",
@@ -1663,7 +2510,14 @@
       "Revenue analytics",
       "Coaching"
     ],
-    "slug": "gong"
+    "slug": "gong",
+    "example": "Review a sales conversation",
+    "steps": [
+      "Use an authorized recorded call with consent",
+      "Review the conversation insights and locate specific discussion points",
+      "Verify against the original call and share only with permitted users"
+    ],
+    "pricing_review": null
   },
   {
     "category": "Sales & Support",
@@ -1677,6 +2531,13 @@
       "AI support",
       "Knowledge management"
     ],
-    "slug": "zendesk"
+    "slug": "zendesk",
+    "example": "Organize support requests",
+    "steps": [
+      "Configure an authorized sandbox with example tickets",
+      "Set routing, tags and approved knowledge-base responses",
+      "Test escalation and permissions before using live customers"
+    ],
+    "pricing_review": null
   }
 ]
